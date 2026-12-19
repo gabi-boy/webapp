@@ -1,3 +1,83 @@
-/* You can add global styles to this file, and also import other style files */
-
 @import 'tailwindcss';
+
+/* ======================
+   JetBrains Mono Nerd Font
+====================== */
+@font-face {
+  font-family: 'JetBrainsMono Nerd Font';
+  src: url('/fonts/JetBrainsMono/JetBrainsMonoNerdFont-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrainsMono Nerd Font';
+  src: url('/fonts/JetBrainsMono/JetBrainsMonoNerdFont-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrainsMono Nerd Font';
+  src: url('/fonts/JetBrainsMono/JetBrainsMonoNerdFont-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ======================
+   CSS Variables
+====================== */
+:root {
+  /* Backgrounds */
+  --bg-deepest: #050505;
+  --bg-main: #0A0A0A;
+  --bg-surface: #111111;
+  --bg-elevated: #181818;
+  --bg-hover: #1F1F1F;
+  --bg-active: #262626;
+
+  /* Reds */
+  --red-primary: #C41E3A;
+  --red-dark: #8B0000;
+  --red-bright: #FF2E4D;
+  --red-muted: #9B1B30;
+
+  /* Text */
+  --text-primary: #F5F5F5;
+  --text-secondary: #A0A0A0;
+  --text-muted: #666666;
+
+  /* Borders */
+  --border: #2A2A2A;
+  --border-light: #333333;
+
+  /* Accent */
+  --gold: #D4AF37;
+
+  /* Font */
+  --font-mono: 'JetBrainsMono Nerd Font', monospace;
+}
+
+/* ======================
+   Base Styles
+====================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: var(--text-primary);
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--bg-main);
+  font-family: var(--font-mono);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
